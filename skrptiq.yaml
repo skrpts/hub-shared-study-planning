@@ -1,0 +1,25 @@
+# --- Identity ---
+id: "4f8a05a5-a2fd-439e-b257-f3061c4ed8ca"
+name: "study-planning"
+display_name: "Study Planning"
+description: "Creates structured revision and study schedules"
+version: "1.0.0"
+engine: ">=0.1.0"
+author:
+  name: "skrptiq"
+  url: "https://hub.skrptiq.ai"
+licence: "MIT"
+repository: "https://github.com/skrpts/hub-shared-study-planning"
+category: "shared"
+tags:
+  - "shared"
+  - "skill"
+contents:
+  skills: 1
+  prompts: 0
+  workflows: 0
+  services: 0
+  sources: 0
+  documents: 0
+  assets: 0
+  total: 1
