@@ -1,9 +1,9 @@
 # --- Identity ---
-id: "4f8a05a5-a2fd-439e-b257-f3061c4ed8ca"
+id: "4b35c26d-6ad3-4929-b79b-f6b3f3f9b412"
 name: "study-planning"
 display_name: "Study Planning"
 description: "Creates structured revision and study schedules"
-version: "1.0.0"
+version: "1.0.1"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
