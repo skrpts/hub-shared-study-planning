@@ -3,7 +3,7 @@ id: "4b35c26d-6ad3-4929-b79b-f6b3f3f9b412"
 name: "study-planning"
 display_name: "Study Planning"
 description: "Creates structured revision and study schedules"
-version: "1.0.2"
+version: "1.0.3"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"
@@ -25,3 +25,17 @@ contents:
   documents: 0
   assets: 0
   total: 1
+
+security:
+  status: "pass"
+  scanned_at: "2026-07-16T14:48:23.728Z"
+  scanner_version: "3.3.0"
+  syntactic: "pass"
+  structural: "pass"
+  detected:
+    services: []
+    permissions: []
+    data_handling: []
+  undeclared: []
+  warnings: []
+  report_url: "https://hub.skrptiq.ai/skrpts/study-planning/security"

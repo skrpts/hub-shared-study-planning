@@ -8,7 +8,7 @@ tags: [Tested, Learning, Planning]
 
 ## Capability
 
-Analyses exam schedules, syllabus content, and available study time to produce structured, realistic revision timetables that prioritise weaker areas.
+Analyzes exam schedules, syllabus content, and available study time to produce structured, realistic revision timetables that prioritize weaker areas.
 
 ## When to Use
 
@@ -22,4 +22,4 @@ Exam dates, syllabus topics, self-assessment of confidence per topic, available 
 
 ## Outputs
 
-Structured revision timetable with daily/weekly study blocks, topic prioritisation, and built-in review sessions
+Structured revision timetable with daily/weekly study blocks, topic prioritization, and built-in review sessions
